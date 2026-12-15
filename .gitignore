@@ -1,0 +1,56 @@
+# Python / editor
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Simulation state, private run settings, and generated artifacts
+checkpoints/
+**/checkpoints/
+legacy_checkpoints*/
+legacy_results*/
+gui_runs/
+runs/
+results/
+outputs/
+output/
+reanalyzed_results*/
+*.progress.pkl
+*.pkl
+*.pickle
+*.jsonl
+*.log
+*.out
+*.tmp
+*.bak
+galactic_census_results.png
+smoke_summary*.json
+*_summary.json
+run_settings.json
+MANIFEST_SHA256.txt
+
+# Third-party dataset: download from its own upstream repository
+Kimura-Ikoma2022-main.zip
+
+# Data downloads and local archives
+*.zip
+
+# Local working copies, extracted archives and smoke-test output
+baseline_copy/
+src_extract/
+smoke/
+*.done
+
+# Personal GUI-saved settings (may contain local file paths)
+ultra_realistic_stress_test_setting.json
